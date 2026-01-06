@@ -1,0 +1,10 @@
+# Tech Stack Overview
+
+Redhorse Engineers and Developers work with:
+
+- **Frontend:** React, TypeScript  
+- **Backend:** Python, Node.js  
+- **Cloud Platforms:** AWS, Azure  
+- **CI/CD:** GitHub Actions, Jenkins  
+- **Infrastructure:** Terraform, Docker, Kubernetes  
+- **Collaboration Tools:** Git, Jira, Confluence

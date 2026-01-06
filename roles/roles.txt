@@ -1,0 +1,24 @@
+# Software Engineer / Developer Role
+
+**Location:** Gainesville, VA or Quantico, VA  
+**Level:** Mid-Senior  
+
+### Role Overview
+Redhorse is seeking **Software Engineers / Developers** to join our teams supporting mission-critical systems. You’ll design, develop, and maintain solutions with a focus on scalability, reliability, and collaboration.
+
+### Responsibilities
+- Develop, test, and maintain software in a cloud environment.
+- Collaborate with systems engineers and architects on end-to-end solutions.
+- Implement CI/CD pipelines and best practices.
+- Contribute to technical design and code reviews.
+
+### Required Skills
+- Python, Node.js, TypeScript, or React experience
+- Cloud platform experience (AWS / Azure)
+- CI/CD and containerization (Docker, Kubernetes)
+- Strong problem-solving and communication skills
+
+### Preferred Skills
+- Experience with DoD or cleared projects
+- Infrastructure as Code (Terraform, CloudFormation)
+- Agile / Scrum methodologies
